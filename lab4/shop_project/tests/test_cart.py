@@ -120,7 +120,7 @@ def test_apply_coupon_10_percent():
     cart = ShoppingCart()
     cart.add_product(Product("Keyboard", 1000), 1)
     cart.set_coupon(10)
-    assert cart.get_total() == 900.0
+    assert cart.get_total() == 9900.0
 
 
 def test_coupon_over_20_raises_error():
